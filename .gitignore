@@ -1,0 +1,29 @@
+# Large video files
+Video/
+output_*.mp4
+
+# YOLOv8 model weights (auto-downloaded by ultralytics on first run)
+yolov8n.pt
+*.pt
+*.pth
+
+# Diagnostic frames from development
+frames/
+
+# Test task materials (company property)
+ruls.pdf
+report_*.txt
+screenshot_*.jpg
+screenshot_example.jpg
+table_detection_submission.zip
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Claude Code settings
+.claude/
